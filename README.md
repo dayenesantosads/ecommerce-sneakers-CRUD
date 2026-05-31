@@ -47,7 +47,7 @@ A aplicação agora é unificada em uma única página que gerencia a exibição
 
 1. Faça o download ou clone este repositório:
 ```bash
-  git clone 
+  git clone https://github.com/dayenesantosads/ecommerce-sneakers-CRUD
 ``` 
 
 2. Abra o terminal na pasta do projeto
